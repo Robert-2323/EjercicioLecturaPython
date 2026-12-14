@@ -21,8 +21,11 @@ while(True):
         break
     except ValueError:
         print("El valor introducido no es valido")
-print(f"Numero de empleados es: {numeroEmpleado}")
-print(f"Apellido : {apellido}")
-print(f"Puesto : {puesto}")
-print(f"Salario: {salario:.2f}€")
-print(f"Dia de alta del empleado: {datetime.date.today().strftime('%d/%m/%Y')}")
+
+print(f"{'':25}PLANTILLA")
+print("EMPLEADO     |     PUESTO     |      SALARIO")
+
+print(f"{apellido}        {puesto}        {salario:.2f}€")
+
+
+#print(f"Dia de alta del empleado: {datetime.date.today().strftime('%d/%m/%Y')}")
